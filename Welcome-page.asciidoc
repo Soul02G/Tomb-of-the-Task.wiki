@@ -29,6 +29,7 @@ Members of the group (GitHub ID):
 . Sergio Andrés Llanos Orozco (@Serinio22)
 . Andrea Vasco Peiró (@Andreavsc30)
 
+* 
 
 - **Character**: 
 Recreation of the character from the original video game, creating the design in various perspectives so that it can be in accordance with the movement.
