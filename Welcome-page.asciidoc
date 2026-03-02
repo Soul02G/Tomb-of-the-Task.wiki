@@ -24,10 +24,10 @@ We separated the tasks into 6 different categories:
 
 Members of the group (GitHub ID):
 
-Sergio Garcia Pérez (@soul02G)
-Jordi Fernández Prat (@jordifdezzz)
-Sergio Andrés Llanos Orozco (@Serinio22)
-Andrea Vasco Peiró (@Andreavsc30)
+. Sergio Garcia Pérez (@soul02G)
+. Jordi Fernández Prat (@jordifdezzz)
+. Sergio Andrés Llanos Orozco (@Serinio22)
+. Andrea Vasco Peiró (@Andreavsc30)
 
 
 - **Character**: 
@@ -39,9 +39,9 @@ Creation of the labyrinth of each level and increasing the difficulty with each 
 - **Enemies**: 
 The design of both characters must be created in their respective perspectives or orientations.
 
-Bats: Enemies that follow a linear, rectilinear movement (left to right or up to down). Once the player comes into contact with them, they automatically lose the game.
+* Bats: Enemies that follow a linear, rectilinear movement (left to right or up to down). Once the player comes into contact with them, they automatically lose the game.
 
-Pufferfish: Enemies that occupy a certain area while on cooldown and do not damage the player. After a certain time, the enemy expands and damages the player if they are within the expansion area. If the player comes into contact with this enemy during this period, they automatically lose the game.
+* Pufferfish: Enemies that occupy a certain area while on cooldown and do not damage the player. After a certain time, the enemy expands and damages the player if they are within the expansion area. If the player comes into contact with this enemy during this period, they automatically lose the game.
 
 - **Linear movement**:
 Create the mechanics so that the player can move from wall to wall without stopping properly.
