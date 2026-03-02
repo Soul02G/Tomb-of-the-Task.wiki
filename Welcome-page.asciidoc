@@ -20,7 +20,7 @@ We separated the tasks into 6 different categories:
 - Efects 
 - Collectibles
 
-                                                        **List of tasks and member assignments**
+                                                      **List of tasks and member assignments**
 
 Members of the group (GitHub ID):
 
@@ -29,7 +29,7 @@ Members of the group (GitHub ID):
 . Sergio Andrés Llanos Orozco (@Serinio22)
 . Andrea Vasco Peiró (@Andreavsc30)
 
-
+                                                         **Tasks**
 
 - **Character (Jordi) + (Sergio)**: 
 Recreation of the character from the original video game, creating the design in various perspectives so that it can be in accordance with the movement.
