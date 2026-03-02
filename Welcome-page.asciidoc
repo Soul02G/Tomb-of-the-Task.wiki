@@ -3,29 +3,38 @@
 
 Tomb of the Mask is an infinite maze-crawler where speed and precision are the only things standing between you and success. Players control a brave explorer who, upon discovering a mystical mask, gains the ability to dash along walls at lightning speed. Your goal is to escape all the labyrinths, dodge lethal traps, collect power-ups, and stay ahead of the rising tide for you to reach the exit.
 
-                                              ![alt](https://m.media-amazon.com/images/I/61ljJZNJV0L.png)
+                                              ![Alt](https://m.media-amazon.com/images/I/61ljJZNJV0L.png)
 
 
                      
                                                                  **Index of sections**
 
-Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, taking into account each member's skills and workflow.
+Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
-We separated the tasks in 6 diferent categories:
+We separated the tasks into 6 different categories:
 
 - Comsmetics
 - Maps
-- Mechanics / Movement
+- Mechanics/Movement
 - Interface
 - Efects 
 - Collectibles
+
+                                                        **List of tasks and member assignments**
+
+Members of the group (GitHub ID):
+
+Sergio Garcia Pérez (@soul02G)
+Jordi Fernández Prat (@jordifdezzz)
+Sergio Andrés Llanos Orozco (@Serinio22)
+Andrea Vasco Peiró (@Andreavsc30)
 
 
 - **Character**: 
 Recreation of the character from the original video game, creating the design in various perspectives so that it can be in accordance with the movement.
 
 - **Labyrinth**:
-
+Creation of the labyrinth of each level and increasing the difficulty with each level.
 
 - **Enemies**: 
 The design of both characters must be created in their respective perspectives or orientations.
@@ -34,12 +43,47 @@ Bats: Enemies that follow a linear, rectilinear movement (left to right or up to
 
 Pufferfish: Enemies that occupy a certain area while on cooldown and do not damage the player. After a certain time, the enemy expands and damages the player if they are within the expansion area. If the player comes into contact with this enemy during this period, they automatically lose the game.
 
-- **Lineal movement**:
+- **Linear movement**:
 Create the mechanics so that the player can move from wall to wall without stopping properly.
 
 - **Main menu**:
+Create the pause menu so that the game can be paused correctly.
 
 - **Pause menu**:
+Crear el menú de pausa para que el juego se pueda pausar correctamente.
 
 - **Store**:
+Create a window with a clear and intuitive store interface. Implement a purchase logic that deducts coins from the total.
+>Upgrades should be saved and applied during gameplay.
 
+- **Music**:
+Add the music to the game. 
+
+- **Coins**:
+Coin creation, coin detection upon touch, and making it disappear upon collection.
+
+- **Settings menu**:
+Configuration window where the sliders and buttons are functional. The settings must be saved and affect the game.
+
+- **goal box**:
+Create the box/zone that marks the end of the level and the window that appears when the level is completed, including a button for the next level, the menu, the score, the stars, and retry the same level.
+
+- **Background**:
+Create the image/video that is behind all levels and the main menu screen.
+
+- **Camera movement**:
+The camera must be centered on the character at all times; it will always be the center of the screen regardless of the movement made.
+
+- **Original mechanic**:
+
+- **Rebound**:
+A square that, when touched, redirects the player towards the square it is facing.
+
+- **Logo creation**:
+Create the logo of our studio for us to integrate into the game.
+
+- **Data save**:
+Being able to save the data of the game.
+
+- **Death screen**:
+When touching any of the elements that cause the character to die, create a window that appears when that happens, including the option to return to the main menu and retry the level.
