@@ -29,62 +29,65 @@ Members of the group (GitHub ID):
 . Sergio Andrés Llanos Orozco (@Serinio22)
 . Andrea Vasco Peiró (@Andreavsc30)
 
-* 
 
-- **Character**: 
+
+- **Character (Jordi) + (Sergio)**: 
 Recreation of the character from the original video game, creating the design in various perspectives so that it can be in accordance with the movement.
 
-- **Labyrinth**:
+- **Labyrinth (Sergio A) + (Sergio)**:
 Creation of the labyrinth of each level and increasing the difficulty with each level.
 
-- **Enemies**: 
+- **Enemies (Andrea)**: 
 The design of both characters must be created in their respective perspectives or orientations.
 
 * Bats: Enemies that follow a linear, rectilinear movement (left to right or up to down). Once the player comes into contact with them, they automatically lose the game.
 
 * Pufferfish: Enemies that occupy a certain area while on cooldown and do not damage the player. After a certain time, the enemy expands and damages the player if they are within the expansion area. If the player comes into contact with this enemy during this period, they automatically lose the game.
 
-- **Linear movement**:
+- **Linear movement (Sergio)**:
 Create the mechanics so that the player can move from wall to wall without stopping properly.
 
-- **Main menu**:
+- **Main menu (Sergio A)**:
 Create the pause menu so that the game can be paused correctly.
 
-- **Pause menu**:
+- **Pause menu (Andrea)**:
 Crear el menú de pausa para que el juego se pueda pausar correctamente.
 
-- **Store**:
+- **Store (Andrea)**:
 Create a window with a clear and intuitive store interface. Implement a purchase logic that deducts coins from the total.
 >Upgrades should be saved and applied during gameplay.
 
-- **Music**:
+- **Music (Andrea)**:
 Add the music to the game. 
 
-- **Coins**:
+- **Coins (Jordi)**:
 Coin creation, coin detection upon touch, and making it disappear upon collection.
 
-- **Settings menu**:
+- **Settings menu (Andrea)**:
 Configuration window where the sliders and buttons are functional. The settings must be saved and affect the game.
 
-- **goal box**:
+- **goal box (Andrea)**:
 Create the box/zone that marks the end of the level and the window that appears when the level is completed, including a button for the next level, the menu, the score, the stars, and retry the same level.
 
-- **Background**:
+- **Background (Jordi)**:
 Create the image/video that is behind all levels and the main menu screen.
 
-- **Camera movement**:
+- **Camera movement (Jordi)**:
 The camera must be centered on the character at all times; it will always be the center of the screen regardless of the movement made.
 
-- **Original mechanic**:
+- **Original mechanic (Sergio A)**:
 
-- **Rebound**:
+- **Rebound (Sergio)**:
 A square that, when touched, redirects the player towards the square it is facing.
 
-- **Logo creation**:
+- **Logo creation (Sergio A)**:
 Create the logo of our studio for us to integrate into the game.
 
-- **Data save**:
+- **Data saved (Sergio)**:
 Being able to save the data of the game.
 
-- **Death screen**:
+- **Death screen (Andrea)**:
 When touching any of the elements that cause the character to die, create a window that appears when that happens, including the option to return to the main menu and retry the level.
+
+- **Credit screen (Jordi)**:
+Create a credit scene when the game is complete.
