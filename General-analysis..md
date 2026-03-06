@@ -35,4 +35,4 @@ The Stage-Based Shift: A massive turning point in the game's version history was
 
 Spinoffs: The game's immense success (surpassing 200 million downloads) led to the 2019 release of a sister game, Tomb of the Mask: Color, which focused on painting the floors of the maze.
 
-Continuous Live-Ops (Up to 2026): The game operates on a "games-as-a-service" model. Recent updates (currently in the 1.24.x versions as of early 2026) have continuously introduced new game mechanics (like a chasing snake enemy), limited-time seasonal events ("Color Quests"), and a steadily expanding roster of collectible masks that grant distinct passive abilities.
+Continuous Live-Ops (Up to 2026): The game operates on a "games-as-a-service" model. Recent updates have continuously introduced new game mechanics (like a chasing snake enemy), limited-time seasonal events ("Color Quests"), and a steadily expanding roster of collectible masks that grant distinct passive abilities.
