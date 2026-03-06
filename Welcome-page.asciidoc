@@ -1,13 +1,13 @@
 
-                                                                 **Tomb of the Mask**
+# **Tomb of the Mask**
 
 Tomb of the Mask is an infinite maze-crawler where speed and precision are the only things standing between you and success. Players control a brave explorer who, upon discovering a mystical mask, gains the ability to dash along walls at lightning speed. Your goal is to escape all the labyrinths, dodge lethal traps, collect power-ups, and stay ahead of the rising tide for you to reach the exit.
 
-                                              ![Alt](https://m.media-amazon.com/images/I/61ljJZNJV0L.png)
+image::https://github.com/Soul02G/prueba/blob/main/tomb.png[alt]
 
 
                      
-                                                                 **Index of sections**
+# **Index of sections**
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
@@ -20,7 +20,7 @@ We separated the tasks into 6 different categories:
 - Efects 
 - Collectibles
 
-                                                      **List of tasks and member assignments**
+# **List of tasks and member assignments**
 
 Members of the group (GitHub ID):
 
@@ -29,7 +29,7 @@ Members of the group (GitHub ID):
 . Sergio Andrés Llanos Orozco (@Serinio22)
 . Andrea Vasco Peiró (@Andreavsc30)
 
-                                                         **Tasks**
+# **Tasks**
 
 - **Character (Jordi) + (Sergio)**: 
 Recreation of the character from the original video game, creating the design in various perspectives so that it can be in accordance with the movement.
