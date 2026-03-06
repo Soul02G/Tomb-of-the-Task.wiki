@@ -1,6 +1,6 @@
 # UI TOMB OF THE MASK
 
-**## Workflow de Menús**
+## Workflow de Menús
 
 La interfaz de usuario de Tomb of the Mask está diseñada para ser simple y clara, permitiendo al jugador navegar fácilmente entre las diferentes pantallas del juego.
 
