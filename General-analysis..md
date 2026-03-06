@@ -5,7 +5,7 @@ Tomb of the Mask is primarily an action-puzzle arcade game. It is heavily catego
 
 ## **Similar Games:** 
 
--**Pac-Man: **The most obvious influence, sharing the core gameplay loop of navigating a maze while collecting dots/coins and avoiding enemies.
+-**Pac-Man:** The most obvious influence, sharing the core gameplay loop of navigating a maze while collecting dots/coins and avoiding enemies.
 
 -**Downwell:** Shares the fast-paced, and vertical retro-arcade aesthetic 
 
