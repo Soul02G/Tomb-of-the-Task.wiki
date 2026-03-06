@@ -31,8 +31,8 @@ Original Creators & Publisher: The game was originally created and developed by 
 
 First period: At launch, the game exclusively featured an infinite, procedurally generated vertical labyrinth where players simply tried to survive as long as possible against a rising tide of doom.
 
-The Stage-Based Shift: A massive turning point in the game's version history was an update that introduced a "stage-based" mode. This added hundreds of specific, handcrafted levels, which shifted the game from a pure high-score chaser to a progression-based puzzle game.
+Main changes: A massive turning point in the game's version history was an update that introduced a "stage-based" mode. This added hundreds of specific, handcrafted levels, which shifted the game from a pure high-score chaser to a progression-based puzzle game.
 
 Spinoffs: The game's immense success (surpassing 200 million downloads) led to the 2019 release of a sister game, Tomb of the Mask: Color, which focused on painting the floors of the maze.
 
-Continuous Live-Ops (Up to 2026): The game operates on a "games-as-a-service" model. Recent updates have continuously introduced new game mechanics (like a chasing snake enemy), limited-time seasonal events ("Color Quests"), and a steadily expanding roster of collectible masks that grant distinct passive abilities.
+Actuallity (Up to 2026): The game operates on a "games-as-a-service" model. Recent updates have continuously introduced new game mechanics (like a chasing snake enemy), limited-time seasonal events ("Color Quests"), and a steadily expanding roster of collectible masks that grant distinct passive abilities.
