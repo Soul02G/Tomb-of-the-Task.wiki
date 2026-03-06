@@ -29,16 +29,16 @@ Durante la partida, el HUD muestra al jugador información importante sobre el e
 Entre los elementos principales del HUD se encuentran:
 
 ### **Contador de monedas**, que muestra las monedas recogidas durante el nivel.
-Archivo: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true)
+Sprite indicador monedas: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true)
 
 ### **Indicador de estrellas**, que representa el progreso o puntuación obtenida en el nivel.
-Archivo: Sprite estrellas ingame.png
+Sprite indicador estrellas: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Spritre%20estrellas%20ingame.png?raw=true)
 
 ### **Botón de pausa**, que permite detener la partida.
-Archivo: Sprite pausa ingame.png
+Sprite botón de pausa: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20pausa%20ingame.png?raw=true)
 
 ### **Indicadores de habilidades o power-ups**, como el escudo.
-Archivo: Sprite escudo ingame.png
+Sprite activar escudo: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true)
 
 Estos elementos permiten al jugador conocer en todo momento su progreso y estado dentro del nivel.
 
