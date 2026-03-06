@@ -3,7 +3,7 @@
 
 Tomb of the Mask is an infinite maze-crawler where speed and precision are the only things standing between you and success. Players control a brave explorer who, upon discovering a mystical mask, gains the ability to dash along walls at lightning speed. Your goal is to escape all the labyrinths, dodge lethal traps, collect power-ups, and stay ahead of the rising tide for you to reach the exit.
 
-image::https://github.com/Soul02G/prueba/blob/main/tomb.png[alt]
+image:https://github.com/Soul02G/Tomb-of-the-Task/blob/31e1e708899de31e98eec2ade583baf09a5f57c1/cosas%20de%20la%20wiki/tomb%20game%20display.png:[alt]
 
 
                      
