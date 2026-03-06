@@ -27,7 +27,7 @@ Durante la partida, el HUD muestra al jugador información importante sobre el e
 Entre los elementos principales del HUD se encuentran:
 
 ### **Contador de monedas**, que muestra las monedas recogidas durante el nivel.
-Archivo: 
+Archivo: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true)
 
 ### **Indicador de estrellas**, que representa el progreso o puntuación obtenida en el nivel.
 Archivo: Sprite estrellas ingame.png
