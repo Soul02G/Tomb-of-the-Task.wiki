@@ -24,6 +24,8 @@ También existen menús de configuración que permiten modificar diferentes opci
 
 Durante la partida, el HUD muestra al jugador información importante sobre el estado del juego.
 
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20HUD.jpeg?raw=true)
+
 Entre los elementos principales del HUD se encuentran:
 
 ### **Contador de monedas**, que muestra las monedas recogidas durante el nivel.
