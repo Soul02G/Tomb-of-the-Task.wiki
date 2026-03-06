@@ -20,31 +20,31 @@ Cuando el jugador completa el nivel, aparece una pantalla que muestra el resulta
 
 También existen menús de configuración que permiten modificar diferentes opciones del juego tanto dentro como fuera de la partida.
 
-**## HUD Analysis**
+## **HUD Analysis**
 
 Durante la partida, el HUD muestra al jugador información importante sobre el estado del juego.
 
 Entre los elementos principales del HUD se encuentran:
 
-**### Contador de monedas**, que muestra las monedas recogidas durante el nivel.
+### **Contador de monedas**, que muestra las monedas recogidas durante el nivel.
 Archivo: Sprite monedas ingame.png
 
-**### Indicador de estrellas**, que representa el progreso o puntuación obtenida en el nivel.
+### **Indicador de estrellas**, que representa el progreso o puntuación obtenida en el nivel.
 Archivo: Sprite estrellas ingame.png
 
-**### Botón de pausa**, que permite detener la partida.
+### **Botón de pausa**, que permite detener la partida.
 Archivo: Sprite pausa ingame.png
 
-**### Indicadores de habilidades o power-ups**, como el escudo.
+### **Indicadores de habilidades o power-ups**, como el escudo.
 Archivo: Sprite escudo ingame.png
 
 Estos elementos permiten al jugador conocer en todo momento su progreso y estado dentro del nivel.
 
-**## Sprite Sheet de UI**
+## **Sprite Sheet de UI**
 
 Los elementos de la interfaz están compuestos por diferentes sprites que representan botones, iconos e indicadores utilizados en los menús y durante el gameplay.
 
-**### Botones**
+### **Botones**
 
 Sprite salir menu, menu ingame.png
 
@@ -56,7 +56,7 @@ Sprite ir a menu, menu revivir.png
 
 Sprite menu revivir.png
 
-**### Iconos**
+### **Iconos**
 
 Sprite monedas ingame.png
 
@@ -68,7 +68,7 @@ Sprite abrir cofre level complete.png
 
 Sprite abrir cofre menu mapa.png
 
-**### Elementos de menú**
+### **Elementos de menú**
 
 Sprite seleccion mapas menu mapa niveles.png
 
