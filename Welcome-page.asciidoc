@@ -5,8 +5,15 @@ Tomb of the Mask is an infinite maze-crawler where speed and precision are the o
 
 image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/tomb%20game%20display.png?raw=true[alt]
 
-                  
-# **Index of sections**
+
+# **List of tasks and member assignments**
+
+Members of the group (GitHub ID):
+
+. Sergio Garcia Pérez (@soul02G)
+. Jordi Fernández Prat (@jordifdezzz)
+. Sergio Andrés Llanos Orozco (@Serinio22)
+. Andrea Vasco Peiró (@Andreavsc30)
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
@@ -18,15 +25,6 @@ We separated the tasks into 6 different categories:
 - Interface
 - Efects 
 - Collectibles
-
-# **List of tasks and member assignments**
-
-Members of the group (GitHub ID):
-
-. Sergio Garcia Pérez (@soul02G)
-. Jordi Fernández Prat (@jordifdezzz)
-. Sergio Andrés Llanos Orozco (@Serinio22)
-. Andrea Vasco Peiró (@Andreavsc30)
 
 ## **Tasks**
 
@@ -90,3 +88,7 @@ When touching any of the elements that cause the character to die, create a wind
 
 - **Credit screen (Jordi)**:
 Create a credit scene when the game is complete.
+
+---
+
+# **Index of sections**
