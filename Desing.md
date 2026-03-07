@@ -6,7 +6,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ## Analysis of each level
 
-| Nivel      | Are           | Cool  |
+| Level      | Mechanics           | Enemies  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
