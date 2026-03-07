@@ -33,10 +33,10 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | Name | Image | Description |
 | ------------- |:-------------:| :-----|
 | Player |![TotM_Icon_%28Version_1 5 3%29 (1)](https://github.com/user-attachments/assets/97da21b8-a0c4-4d85-a7ab-5b531c729673) | The character that the player controls.|
-| Dots | ![Dot](https://github.com/user-attachments/assets/9c7424d7-a627-4417-8a2a-8dc00510eba8) | Dots are a very common collectible item that appear in all stages. |
-| Coins| ![In-Game_Coin](https://github.com/user-attachments/assets/c1143dbb-b054-484d-8e97-fd341545e80b)| Coins are level-collectible items serving as the only source of currency. |
+| Dots | ![Dot](https://github.com/user-attachments/assets/9c7424d7-a627-4417-8a2a-8dc00510eba8) | Dots are a very common collectible item that appear in all stages.|
+| Coins| ![In-Game_Coin](https://github.com/user-attachments/assets/c1143dbb-b054-484d-8e97-fd341545e80b)| Coins are level-collectible items serving as the only source of currency.|
 | Stars | ![Star (1)](https://github.com/user-attachments/assets/3c7a0ae4-48c7-4996-8d1e-61f8aff76329)| Stars are level-collectible items, there are always exactly 3 stars per stage.|
-| Shield| ![Shield_Upgrade](https://github.com/user-attachments/assets/e1a50ae8-6510-4c63-9c40-1d9efe6cc505)| The Shield protects the player from being killed by hazards for 20 seconds.|
+| Shield | ![Shield_Upgrade](https://github.com/user-attachments/assets/e1a50ae8-6510-4c63-9c40-1d9efe6cc505)| Protects the player from being killed by hazards for 20 seconds.|
 | Ice Box |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729)| An empty yellow square that the player can break by dashing through.|
 | Trampoline |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)| When player dashes into a it, they will be bounced off in a perpendicular direction in a straight line until they fall into something.|
 | Exit (Win gate) |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/b/bc/Exit.png/revision/latest/scale-to-width-down/27?cb=20230127172050)| Ends the stage.|
