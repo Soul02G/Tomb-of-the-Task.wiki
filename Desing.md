@@ -6,7 +6,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ## Analysis of each level
 
-| Level      | Mechanics           | Enemies  |
+| Level | Mechanics | Enemies |
 | ------------- |:-------------:| -----:|
 |  1 |  |  |
 |  9 |  |  |
