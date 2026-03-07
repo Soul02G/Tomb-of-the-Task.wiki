@@ -22,6 +22,8 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | ------------- |:-------------:| -----:|
 | Ice Box |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729)| An empty yellow square that the player can break by dashing through.|
 | Trampoline |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)| When player dashes into a it, they will be bounced off in a perpendicular direction in a straight line until they fall into something.|
+| Spikes |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/d/de/Spike.png/revision/latest/scale-to-width-down/27?cb=20220801024549)| They are the first hazards the player is introduced to, kills the player upon contact.|
+
 
 ## Gameplay
 
