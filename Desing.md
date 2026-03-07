@@ -4,3 +4,6 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ![alt](https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TombOfTheMask_image1600w.jpg)
 
+## Gameplay
+
+
