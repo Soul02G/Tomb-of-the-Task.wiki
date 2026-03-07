@@ -61,7 +61,7 @@ The animations are organized into sprite sheets, where each image contains the d
 
 
 
-## Tiles levels 
+## Level art
 
 ## Resolution
 
