@@ -27,6 +27,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | Bat |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/ad/Bat.png/revision/latest/scale-to-width-down/27?cb=20220801024620)| They can only move back and forth relatively slowly on either x- or y-directions, turning around when hitting a wall. They will kill on physical contact with a player.|
 | Dart Trap |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/29/Dart.png/revision/latest/scale-to-width-down/27?cb=20250802155544)| It has the ability to shoot darts in a fixed direction, projectiles fired by the dart trap will move continuously until they hit a wall or a player. |
 | Fish |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/25/Puffer.png/revision/latest/scale-to-width-down/27?cb=20240611024728)| Alternates from their passive and active state, indicated by their color changing to cyan and back again. When they are in their passive state, they will occupy a 1 block and act as a normal solid block. In active state will become a 3 by 3 block space and will kill the player on contact.|
+| Monkey |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/27/Monkey.png/revision/latest/scale-to-width-down/27?cb=20220801024641)| Appears at the top of the screen and, after a short delay, drops a deadly projectile.|
 
 ## Gameplay
 
