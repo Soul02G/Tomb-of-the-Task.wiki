@@ -18,6 +18,9 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 #### Interaction with the assets:
 
+| Name | Image | Description |
+| Ice Box |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729)| An empty yellow square that the player can break by dashing through.|
+
 ## Gameplay
 
 
