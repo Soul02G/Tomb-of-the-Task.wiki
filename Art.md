@@ -63,19 +63,7 @@ The animations are organized into sprite sheets, where each image contains the d
 
 ## Level art
 
-## Resolution
 
-The base size of the sprites are:
-10 × 10 pixels for the main elements.
-
-This small resolution allows:
-to maintain a simple pixel art style
-
-to reduce the weight of the assets
-
-to facilitate the creation of animations.
-
-The images are exported in PNG format with transparency to be able to integrate them correctly within the game engine.
 
 
 ## Sprite sheet
