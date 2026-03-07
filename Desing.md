@@ -28,10 +28,11 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ## Gameplay
 
-#### Interaction with the assets
+#### All Elements
 
 | Name | Image | Description |
 | ------------- |:-------------:| :-----|
+| Player |![TotM_Icon_%28Version_1 5 3%29](https://github.com/user-attachments/assets/3ce04e0f-2426-4eca-8a9a-971568a82ac9)|.|
 | Ice Box |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729)| An empty yellow square that the player can break by dashing through.|
 | Trampoline |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)| When player dashes into a it, they will be bounced off in a perpendicular direction in a straight line until they fall into something.|
 | Exit (Win gate) |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/b/bc/Exit.png/revision/latest/scale-to-width-down/27?cb=20230127172050)| Ends the stage.|
