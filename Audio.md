@@ -4,9 +4,9 @@
 
 | Track | Description |
 | ----------- | -------- | 
-| GroovyTraps (Tomb of the Mask OST)[URL] | plays during a stage in stage Mode |
-| Tomb of the Mask - Crystal Nocturne[URL] | plays on the game's menu  |
-| Main screen[URL] | The song that plays on the main screen of the game when you open it |
+| [GroovyTraps (Tomb of the Mask OST)](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/GroovyTraps%20(Tomb%20of%20the%20Mask%20OST).wav) | plays during a stage in stage Mode |
+| [Tomb of the Mask - Crystal Nocturne](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tomb%20of%20the%20Mask%20-%20Crystal%20Nocturne.wav) | plays on the game's menu  |
+| [Main screen](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/main%20screen%20track.wav) | The song that plays on the main screen of the game when you open it |
 
 ---
 
@@ -19,27 +19,17 @@
 | [Dot Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20dots.wav) | A rapid high-pitched "beep" |
 | [Coin Collection]() | A slightly louder more resonant "ding" that stands out from the standard dots. |
 | [Star Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A multi-tonal melodic chime indicating a major pickup. |
-|[Rebound impact]() | A very similar sound to the others, provoqued when a rebound platform is used |
+|[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/rebound.wav) | A very similar sound to the others, provoqued when a rebound platform is used |
 ---
 
 ## Traps & Enemies
 
 | Track | Description |
 | ----------- | -------- |
-| Spike Trap Activation[URL]() | A quick, metallic clicking sound when spikes protrude from the walls |
-| Bat Enemy[URL]() | A high-pitched squeak accompanied by a faint flapping noise |
-| Pufferfish Enemy[URL]() | A rubbery, inflating "bloop" sound when they expand their spikes |
-| Dart Trap() | A spit sound when a projectile is fired |
----
-
-## Power-Ups & Status 
-
-| Track | Description |
-| ----------- | -------- |
-| Shield Activation/Equip[URL]() | A rising electronic sound |
-| Shield Break[URL]() | Crashing sound protecting you from a hit |
-| Multiplier Increase[URL]() | An ascending, pitch that plays as your combo meter goes up |
-
+| [Spike Trap Activation](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/spike%20trap.wav) | A quick, metallic clicking sound when spikes protrude from the walls |
+| [Bat Enemy](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/bats.wav) | A high-pitched squeak accompanied by a faint flapping noise |
+| [Pufferfish Enemy](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pufferfish.wav) | A rubbery, inflating "bloop" sound when they expand their spikes |
+| [Dart Trap](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/dart%20trap.wav) | A spit sound when a projectile is fired |
 ---
 
 ## UI
