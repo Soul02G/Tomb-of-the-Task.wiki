@@ -16,7 +16,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | 17 | - | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/a9/Trap.png/revision/latest/scale-to-width-down/27?cb=20220801024605)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/ad/Bat.png/revision/latest/scale-to-width-down/27?cb=20220801024620)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/29/Dart.png/revision/latest/scale-to-width-down/27?cb=20250802155544) |
 | 22 | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741) | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/d/de/Spike.png/revision/latest/scale-to-width-down/27?cb=20220801024549)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/a9/Trap.png/revision/latest/scale-to-width-down/27?cb=20220801024605)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/25/Puffer.png/revision/latest/scale-to-width-down/27?cb=20240611024728)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/27/Monkey.png/revision/latest/scale-to-width-down/27?cb=20220801024641) |
 
-#### Mechanics
+#### Interaction with the assets:
 
 ## Gameplay
 
