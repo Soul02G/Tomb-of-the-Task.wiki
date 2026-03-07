@@ -10,7 +10,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 | Level | Map | Description |
 | ------------- |:-------------:| :-----|
-| |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/5/58/Stage_1.png/revision/latest?cb=20240113170711) | |
+| | ![Stage_1 (1)](https://github.com/user-attachments/assets/856c6d68-8715-48fc-b4d4-21d8c586bbb8) | |
 
 #### Asset by level
 
