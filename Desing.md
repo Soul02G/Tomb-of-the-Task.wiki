@@ -10,7 +10,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | ------------- |:-------------:| -----:|
 |  1 |  |  |
 |  9 |  |  |
-| 14 | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729) |  |
+| 14 | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729) | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/ad/Bat.png/revision/latest/scale-to-width-down/27?cb=20220801024620) |
 | 17 |  |  |
 | 22 |  |  |
 
