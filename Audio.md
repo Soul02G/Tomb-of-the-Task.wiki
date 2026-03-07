@@ -4,8 +4,9 @@
 
 | Track | Description |
 | ----------- | -------- | 
-| GroovyTraps (Tomb of the Mask OST)[URL] | ... |
-| Tomb of the Mask - Crystal Nocturne[URL] | ... |
+| GroovyTraps (Tomb of the Mask OST)[URL] | plays during a stage in stage Mode |
+| Tomb of the Mask - Crystal Nocturne[URL] | plays on the game's menu  |
+|
 
 ---
 
@@ -13,12 +14,12 @@
 
 | Track | Description |
 | ----------- | -------- |
-| Swipe/Dash[URL] | A sharp synthetic "whoosh" or "zip" that plays every time the character dashes. |
-| Wall Impact[URL] | A muted bass-heavy "thud" or bump when the character hits the end of a corridor. |
+| Swipe/Dash[URL] | A sharp synthetic sound that plays every time the character dashes. |
+| Wall Impact[URL] | A bump when the character hits the end of a corridor. |
 | Dot Collection[URL] | A rapid high-pitched "blip" (very similar to Pac-Man pellets). |
 | Coin Collection[URL] | A slightly louder more resonant "ding" that stands out from the standard dots. |
 | Star Collection[URL] | A multi-tonal melodic chime indicating a major pickup. |
-
+| Rebound impact | 
 ---
 
 ## Traps & Enemies
@@ -28,8 +29,6 @@
 | Spike Trap Activation[URL] | A quick, metallic "shing" or clicking sound when spikes protrude from the walls |
 | Bat Enemy[URL] | A high-pitched squeak accompanied by a faint flapping noise |
 | Pufferfish Enemy[URL] | A rubbery, inflating "bloop" sound when they expand their spikes |
-| Dart/Statue Trap[URL] | A sharp "spit" or "pew" sound when a projectile is fired |
-| Liquid Bubbling[URL] | A low, ambient, 8-bit boiling/bubbling sound from the rising tide itself |
 
 ---
 
