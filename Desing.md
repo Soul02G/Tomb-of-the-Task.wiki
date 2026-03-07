@@ -51,8 +51,8 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 While the original title relied on swipe-based controls, been designed for touch interfaces. In contrast to the original mechanics, this recreation maps player movement to the standard WASD and arrow keys optimizing the game for PC users.
 
+<img width="1000" height="180" alt="pixil-frame-0 (5)" src="https://github.com/user-attachments/assets/87036eba-3f01-497a-b065-7fe1188fbd05" />
 
-<img width="750" height="135" alt="pixil-frame-0 (4)" src="https://github.com/user-attachments/assets/4ed685f0-5af7-42e2-bd33-ebe175322bf5" />
 
 
 
