@@ -1,13 +1,12 @@
-## Art
+## Mood analysis
 
-The game uses a minimalist pixel art style based on arcade games.
+The visual style of the game is based by tomb of the mask.
+The overall mood is arcade, retro and adventurous. The game takes place inside an old labyrinths, that you have to achieve how to exit.
 
-Main characteristics:
+The art style uses pixel art with bright neon colors, combined with dark backgrounds.
+The sprites design are simple and iconic.
 
--Pixel Art
-- Neon colors
-- High contrast
-- Simple shapes
+The game art of the game is full of mystery and adventure. It has that retro arcade feel that the game art of old arcade games had.
 
 ## Sprites
 
