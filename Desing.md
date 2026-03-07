@@ -36,6 +36,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | Dots | ![Dot](https://github.com/user-attachments/assets/9c7424d7-a627-4417-8a2a-8dc00510eba8) | Dots are a very common collectible item that appear in all stages. |
 | Coins| ![In-Game_Coin](https://github.com/user-attachments/assets/c1143dbb-b054-484d-8e97-fd341545e80b)| Coins are level-collectible items serving as the only source of currency. |
 | Stars | ![Star (1)](https://github.com/user-attachments/assets/3c7a0ae4-48c7-4996-8d1e-61f8aff76329)| Stars are level-collectible items, there are always exactly 3 stars per stage.|
+| Shield| ![Shield_Upgrade](https://github.com/user-attachments/assets/e1a50ae8-6510-4c63-9c40-1d9efe6cc505)| The Shield protects the player from being killed by hazards for 20 seconds.|
 | Ice Box |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/2b/Box.png/revision/latest/scale-to-width-down/27?cb=20220801024729)| An empty yellow square that the player can break by dashing through.|
 | Trampoline |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741)| When player dashes into a it, they will be bounced off in a perpendicular direction in a straight line until they fall into something.|
 | Exit (Win gate) |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/b/bc/Exit.png/revision/latest/scale-to-width-down/27?cb=20230127172050)| Ends the stage.|
@@ -45,4 +46,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | Dart Trap |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/29/Dart.png/revision/latest/scale-to-width-down/27?cb=20250802155544)| It has the ability to shoot darts in a fixed direction, projectiles fired by the dart trap will move continuously until they hit a wall or a player. |
 | Fish |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/25/Puffer.png/revision/latest/scale-to-width-down/27?cb=20240611024728)| Alternates from their passive and active state, indicated by their color changing to cyan and back again. When they are in their passive state, they will occupy a 1 block and act as a normal solid block. In active state will become a 3 by 3 block space and will kill the player on contact.|
 | Monkey |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/27/Monkey.png/revision/latest/scale-to-width-down/27?cb=20220801024641)| Appears at the top of the screen and, after a short delay, drops a deadly projectile.|
+
+## Controls
+
 
