@@ -8,11 +8,11 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 | Level      | Mechanics           | Enemies  |
 | ------------- |:-------------:| -----:|
-|  1 |  | $1600 |
-|  9 |       |   $12 |
-| 14 |       |    $1 |
-| 17 |      |    $1 |
-| 22 |     |    $1 |
+|  1 |  |  |
+|  9 |  |  |
+| 14 | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/9/9c/Spring.png/revision/latest/scale-to-width-down/27?cb=20220801024741) |  |
+| 17 |  |  |
+| 22 |  |  |
 
 ## Gameplay
 
