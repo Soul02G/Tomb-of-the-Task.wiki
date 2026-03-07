@@ -25,7 +25,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 | Spikes |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/d/de/Spike.png/revision/latest/scale-to-width-down/27?cb=20220801024549)| They are the first hazards the player is introduced to, kills the player upon contact.|
 | Hidden Spikes |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/a9/Trap.png/revision/latest/scale-to-width-down/27?cb=20220801024605)| They activate after they detect the player touching them or standing next to them, Once activated, they'll take a second before deadly projections that can kill the player shoot out of the surface.|
 | Bat |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/a/ad/Bat.png/revision/latest/scale-to-width-down/27?cb=20220801024620)| They can only move back and forth relatively slowly on either x- or y-directions, turning around when hitting a wall. They will kill on physical contact with a player.|
-
+| Dart Trap |![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/2/29/Dart.png/revision/latest/scale-to-width-down/27?cb=20250802155544)| It has the ability to shoot darts in a fixed direction, projectiles fired by the dart trap will move continuously until they hit a wall or a player. |
 
 ## Gameplay
 
