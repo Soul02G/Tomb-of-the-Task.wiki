@@ -20,6 +20,10 @@
 | [Coin Collection]() | A slightly louder more resonant "ding" that stands out from the standard dots. |
 | [Star Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A star pickup. |
 |[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/rebound.wav) | A very similar sound to the others, provoqued when a rebound platform is used |
+| [1 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/1_star.wav) | A 1 star level |
+| [2 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/2_star.wav) | A 2 star level |
+| [3 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/3_star.wav) | A 3 star level |
+| [Death](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Death.wav) | Sharp sound when the character dies |
 ---
 
 ## Traps & Enemies
