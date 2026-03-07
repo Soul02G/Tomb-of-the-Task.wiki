@@ -6,7 +6,7 @@
 | ----------- | -------- | 
 | GroovyTraps (Tomb of the Mask OST)[URL] | plays during a stage in stage Mode |
 | Tomb of the Mask - Crystal Nocturne[URL] | plays on the game's menu  |
-|
+| Main screen[URL] | The song that plays on the main screen of the game when you open it |
 
 ---
 
@@ -19,17 +19,17 @@
 | Dot Collection[URL] | A rapid high-pitched "blip" (very similar to Pac-Man pellets). |
 | Coin Collection[URL] | A slightly louder more resonant "ding" that stands out from the standard dots. |
 | Star Collection[URL] | A multi-tonal melodic chime indicating a major pickup. |
-| Rebound impact | 
+| Rebound impact[URL] | ............ |
 ---
 
 ## Traps & Enemies
 
 | Track | Description |
 | ----------- | -------- |
-| Spike Trap Activation[URL] | A quick, metallic "shing" or clicking sound when spikes protrude from the walls |
+| Spike Trap Activation[URL] | A quick, metallic clicking sound when spikes protrude from the walls |
 | Bat Enemy[URL] | A high-pitched squeak accompanied by a faint flapping noise |
 | Pufferfish Enemy[URL] | A rubbery, inflating "bloop" sound when they expand their spikes |
-
+| Dart Trap | A spit sound when a projectile is fired |
 ---
 
 ## Power-Ups & Status 
@@ -38,8 +38,6 @@
 | ----------- | -------- |
 | Shield Activation/Equip[URL] | A rising electronic sound |
 | Shield Break[URL] | Crashing sound protecting you from a hit |
-| Magnet Activation[URL] | A continuous low-pitched pulsing vibration |
-| Freeze Activation[URL] | A sharp sound when enemies are frozen |
 | Multiplier Increase[URL] | An ascending, pitch that plays as your combo meter goes up |
 
 ---
