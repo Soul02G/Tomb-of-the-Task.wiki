@@ -6,7 +6,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ## Analysis of each level
 
-| Level | Mechanics | Enemies |
+| Level | Mechanics | Hazards |
 | ------------- |:-------------:| -----:|
 |  1 | - | - |
 |  9 | - | ![alt](https://static.wikia.nocookie.net/tomb-of-the-mask/images/d/de/Spike.png/revision/latest/scale-to-width-down/27?cb=20220801024549) |
