@@ -28,6 +28,10 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 ## Gameplay
 
+#### Game Process
+
+In each level, the player appears in the spawn point and must, by avoiding enemies or traps, find the exit gate. The game is not based on repetition but it is based on pattern learning and fast thinking, stoping on some spots could be mortal and penalizable
+
 #### All Elements
 
 | Name | Image | Description |
