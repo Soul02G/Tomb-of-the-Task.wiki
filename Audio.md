@@ -1,5 +1,9 @@
 # **Track list**
 ---
+
+The audios in Tomb of the Mask plays a huge role in the game's overall feel, blending a classic arcade vibe with modern mobile pacing. The soundtrack relies on upbeat, 16-bit-style synth music that keeps the energy high while you navigate the maze. Because the gameplay is so fast and reflex-heavy, the sound effects are designed to give you instant, clear feedback. Every quick swipe, collected coin, and wall impact has a distinct, snappy sound. Together, the fast-paced music and rapid-fire sound effects create a rhythm that perfectly matches the game's speed and keeps players focused on the action.
+
+---
 ## Main tracks (Background music)
 
 | Track | Description |
@@ -40,9 +44,8 @@
 
 | Track | Description |
 | ----------- | -------- |
-| Menu Navigation[URL]() | A crisp, sharp "tick" or "click" for tapping UI buttons.
-| Chest Opening[URL]() | A wooden creak followed by a magical reveal sound.
-| Mask Unlock/Equip[URL]() | A heavy metallic clank.
-| Level Complete / Win Screen[URL]() | A short upbeat.
-| Death / Game Over[URL]() | An xplosion sound that immediately stops the background music.
-|Revive[URL]() | An ascending twinkle if the player uses a revive mechanic.
+| [Menu Navigation]() | A crisp, sharp "tick" or "click" for tapping UI buttons.
+| [Level Complete]() | ..... |
+| [Win Screen]() | A short upbeat |
+| [Game Over]() | An xplosion sound that immediately stops the background music.
+| [Revive]() | An ascending twinkle if the player uses a revive mechanic.
