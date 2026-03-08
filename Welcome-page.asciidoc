@@ -5,6 +5,15 @@ Tomb of the Mask is an infinite maze-crawler where speed and precision are the o
 
 image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/tomb%20game%20display.png?raw=true[alt]
 
+# **Index of sections**
+
+-[Welcome page](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Welcome-page)
+-[General analysis](https://github.com/Soul02G/Tomb-of-the-Task/wiki/General-analysis.)
+-[Design](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Desing)
+-[UI](https://github.com/Soul02G/Tomb-of-the-Task/wiki/UI)
+-[Audio](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Audio)
+-[Art](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Art)
+
 
 # **List of tasks and member assignments**
 
