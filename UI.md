@@ -22,7 +22,7 @@ There are also settings menus that allow the player to modify different game opt
 
 ---
 
-## HUD Analysis
+# HUD Analysis
 
 During gameplay, the HUD shows the player important information about the state of the game.
 
@@ -30,98 +30,55 @@ During gameplay, the HUD shows the player important information about the state 
 
 The main HUD elements include:
 
-### Coin Counter
-Shows the coins collected during the level.  
-
-Coin indicator sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true" width="120">
-
-### Star Indicator
-Represents the progress or score obtained in the level.  
-
-Star indicator sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20ingame.png?raw=true" width="120">
-
-### Pause Button
-Allows the player to pause the game.  
-
-Pause button sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20pausa%20ingame.png?raw=true" width="120">
-
-### Ability / Power-up Indicators
-For example, the shield ability.  
-
-Shield activation sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="120">
-
-These elements allow the player to always know their progress and status within the level.
+| Element | Sprite |
+|------|------|
+| **Coin Counter** – Shows the coins collected during the level | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true" width="80"> |
+| **Star Indicator** – Represents the progress or score obtained in the level | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20ingame.png?raw=true" width="80"> |
+| **Pause Button** – Allows the player to pause the game | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20pausa%20ingame.png?raw=true" width="80"> |
+| **Shield / Power-up Indicator** – Ability activation icon | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="80"> |
 
 ---
 
 # UI Sprite Sheet
 
-The interface elements are composed of different sprites that represent buttons, icons, and indicators used in menus and during gameplay.
-
----
-
 ## Buttons
 
-Exit menu sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20salir%20menu,%20menu%20ingame.png?raw=true" width="150">
-
-Continue playing / Exit to level map sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seguir%20jugando%20y%20salir%20a%20level%20map,%20menu%20iingame.png?raw=true" width="150">
-
-Revive menu sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20menu%20revivir.png?raw=true" width="200">
+| Button | Sprite |
+|------|------|
+| Exit Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20salir%20menu,%20menu%20ingame.png?raw=true" width="100"> |
+| Continue Playing / Exit to Level Map | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seguir%20jugando%20y%20salir%20a%20level%20map,%20menu%20iingame.png?raw=true" width="100"> |
+| Revive Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20menu%20revivir.png?raw=true" width="120"> |
 
 ---
 
 ## Icons
 
-Coins sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true" width="120">
-
-Star sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20estrella_sola.png?raw=true" width="120">
-
-Shield sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="120">
-
-Open chest (in level) sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20level%20complete.png?raw=true" width="150">
-
-Open chest (menu) sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20menu%20mapa%20niveles.png?raw=true" width="150">
+| Icon | Sprite |
+|------|------|
+| Coins | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true" width="80"> |
+| Star | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20estrella_sola.png?raw=true" width="80"> |
+| Shield | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="80"> |
+| Open Chest (Level) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20level%20complete.png?raw=true" width="100"> |
+| Open Chest (Menu) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20menu%20mapa%20niveles.png?raw=true" width="100"> |
 
 ---
 
 ## Menu Elements
 
-Map selection menu sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seleccion%20mapas%20menu%20mapa%20niveles.png?raw=true" width="200">
-
-Map section menu sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20apartado%20mapas%20menu%20mapa%20niveles.png?raw=true" width="200">
-
-Settings menu sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20configuracion%20menu%20mapa%20niveles.png?raw=true" width="200">
-
-Menu typography sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20tipografia%20menu%20mapa%20niveles.png?raw=true" width="200">
-
-Menu coins sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20menu%20mapa%20niveles.png?raw=true" width="150">
+| Element | Sprite |
+|------|------|
+| Map Selection | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seleccion%20mapas%20menu%20mapa%20niveles.png?raw=true" width="150"> |
+| Map Section | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20apartado%20mapas%20menu%20mapa%20niveles.png?raw=true" width="150"> |
+| Settings Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20configuracion%20menu%20mapa%20niveles.png?raw=true" width="150"> |
+| Menu Typography | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20tipografia%20menu%20mapa%20niveles.png?raw=true" width="150"> |
+| Menu Coins | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20menu%20mapa%20niveles.png?raw=true" width="120"> |
 
 ---
 
 ## Level Indicators
 
-Collected coins (level complete) sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20coleccionadas%20level%20complete.png?raw=true" width="150">
-
-Collected stars (level complete) sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20coleccionadas%20level%20complete.png?raw=true" width="150">
-
-Level complete summary sprite:  
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true" width="300">
+| Indicator | Sprite |
+|------|------|
+| Collected Coins (Level Complete) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20coleccionadas%20level%20complete.png?raw=true" width="120"> |
+| Collected Stars (Level Complete) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20coleccionadas%20level%20complete.png?raw=true" width="120"> |
+| Level Complete Summary | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true" width="250"> |
