@@ -1,14 +1,14 @@
 # **Track list**
 ---
 
-The audios in Tomb of the Mask plays a huge role in the game's overall feel, blending a classic arcade vibe with modern mobile pacing. The soundtrack relies on upbeat, 16-bit-style synth music that keeps the energy high while you navigate the maze. Because the gameplay is so fast and reflex-heavy, the sound effects are designed to give you instant, clear feedback. Every quick swipe, collected coin, and wall impact has a distinct, snappy sound. Together, the fast-paced music and rapid-fire sound effects create a rhythm that perfectly matches the game's speed and keeps players focused on the action.
+The audios in Tomb of the Mask play a huge role in the game's overall feel, blending a classic arcade vibe with modern mobile pacing. The soundtrack is composed of upbeat, 16-bit-style synth music that maintains a high level of energy as you get through the maze. Because you have to move quickly and rely on your reflexes a lot, the sound effects are made to give you clear feedback right away. Every quick swipe, collected coin, and wall impact has a distinct, snappy sound. The fast music and sound effects work together to make a rhythm that fits the speed of the game and keeps players focused on what's happening.
 
 ---
-## Main tracks (Background music)
+## Main tracks (background music)
 
 | Track | Description |
 | ----------- | -------- | 
-| [GroovyTraps (Tomb of the Mask OST)](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/GroovyTraps%20(Tomb%20of%20the%20Mask%20OST).wav) | plays during a stage in stage Mode |
+| [GroovyTraps (Tomb of the Mask OST)](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/GroovyTraps%20(Tomb%20of%20the%20Mask%20OST).wav) | plays during a stage in Stage Mode |
 | [Tomb of the Mask - Crystal Nocturne](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tomb%20of%20the%20Mask%20-%20Crystal%20Nocturne.wav) | plays on the game's menu  |
 | [Main screen](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/main%20screen%20track.wav) | The song that plays on the main screen of the game when you open it |
 
@@ -21,14 +21,15 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 | [Swipe/Dash](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/dash.wav) | Sharp synthetic sound that plays every time the character dashes. |
 | [Wall Impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/hitting%20wall.wav) | A bump when the character hits the end of a corridor. |
 | [Dot Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20dots.wav) | Rapid high-pitched "beep" |
-| [Coin Collection]() | A slightly louder more resonant "ding" that stands out from the standard dots. |
+| [Coin Collection]() | A slightly louder, more resonant "ding" that stands out from the standard dots. |
 | [Star Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A star pickup. |
-|[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tramplin.wav) | A very similar sound to the others, provoqued when a rebound platform is used |
+|[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tramplin.wav) | A very similar sound to the others, provoked when a rebound platform is used |
 | [1 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/1_star.wav) | A 1 star level |
 | [2 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/2_star.wav) | A 2 star level |
 | [3 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/3_star.wav) | A 3 star level |
 | [Death](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Death.wav) | Sharp sound when the character dies |
-| [Hitting wall](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/hitting%20wall.wav) | .... |
+| [Hitting wall](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/hitting%20wall.wav) | A slightly heavier, bass-filled thud if hitting a specific blocked pathway. |
+
 ---
 
 ## Traps & Enemies
@@ -46,14 +47,14 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 
 | Track | Description |
 | ----------- | -------- |
-| [Menu Navigation](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/menu%20selector.wav) | A crisp, sharp "tick" or "click" for tapping UI buttons |
-| [Name appereance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/name%20apperence.wav) | .... |
-| [Zoom in to start the game](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/zoom%20in%20start%20the%20game.wav) | A short upbeat |
-| [Level Complete](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20complete.wav) | ..... |
-| [Level exiting](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20exiting.wav) | ..... |
-| [Level selector](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20selector.wav) | ..... |
-| [Game Over](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/game%20over.wav) | An xplosion sound that immediately stops the background music |
-| [Next level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/next%20level.wav) | ...... |
-| [Pause button](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | ..... |
-| [Start level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/start%20level.wav) | ..... |
-| [Pause button appereance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | .... |
+| [Menu Navigation](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/menu%20selector.wav) | A sharp "tick" or "click" for tapping UI buttons |
+| [Name appearance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/name%20apperence.wav) | Title or text drops onto the screen. |
+| [Zoom in to start the game.](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/zoom%20in%20start%20the%20game.wav) | A short, upbeat |
+| [Level Complete](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20complete.wav) | The sound that the character makes when a level is complete |
+| [Level exiting](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20exiting.wav) | A fast sound as the screen transitions away from the gameplay area. |
+| [Level selector](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20selector.wav) | Click when swiping through the map of stages. |
+| [Game Over](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/game%20over.wav) | An explosion sound that immediately stops the background music |
+| [Next level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/next%20level.wav) | When a level is complete, the sound that generates the "next level" button |
+| [Pause button](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | Same sound as the UI interface sound |
+| [Start level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/start%20level.wav) | A long metallic sound when the player makes the first move |
+| [Pause button appearance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | metallic slide sound as the menu opens. |
