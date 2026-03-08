@@ -8,7 +8,7 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 #### Level composition
 
-| Level | Map || Level | Map |
+| Level | Map | Level | Map |
 | ------------- |:-------------:| ------------- |:-------------:|
 | 1 | ![Stage_1 (2)](https://github.com/user-attachments/assets/daa2c3f8-9411-4665-8b5f-7f90298d8447) | 9 | ![Stage_9](https://github.com/user-attachments/assets/14c60761-e5c7-4117-8fc6-0b0eefa83f21) |
 | 14 | ![Stage_14](https://github.com/user-attachments/assets/9c7ea8ad-5902-4430-bd55-29914ff79106) | 17 | ![Stage_17](https://github.com/user-attachments/assets/24c94e86-1cbc-4358-9b64-5e439c8d38be) |
