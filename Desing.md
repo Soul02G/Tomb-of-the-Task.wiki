@@ -53,8 +53,9 @@ In each level, the player appears at the spawn point and must find the exit gate
 
 While the original title relied on swipe-based controls, been designed for touch interfaces. In contrast to the original mechanics, this recreation maps player movement to the standard WASD and arrow keys optimizing the game for PC users.
 
-<img width="1000" height="180" alt="pixil-frame-0 (5)" src="https://github.com/user-attachments/assets/87036eba-3f01-497a-b065-7fe1188fbd05" />
+Besides that, we'll be adding some extra buttons for menu traveling, accepting, declining or some power ups.
 
+<img width="1000" height="180" alt="pixil-frame-0 (5)" src="https://github.com/user-attachments/assets/87036eba-3f01-497a-b065-7fe1188fbd05" />
 
 
 
