@@ -21,7 +21,7 @@ The audios in Tomb of the Mask play a huge role in the game's overall feel, blen
 | [Swipe/Dash](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/dash.wav) | Sharp synthetic sound that plays every time the character dashes. |
 | [Wall Impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/hitting%20wall.wav) | A bump when the character hits the end of a corridor. |
 | [Dot Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20dots.wav) | Rapid high-pitched "beep" |
-| [Coin Collection]() | A slightly louder, more resonant "ding" that stands out from the standard dots. |
+| [Coin Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A slightly louder, more resonant "ding" that stands out from the standard dots. |
 | [Star Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A star pickup. |
 |[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tramplin.wav) | A very similar sound to the others, provoked when a rebound platform is used |
 | [1 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/1_star.wav) | A 1 star level |
