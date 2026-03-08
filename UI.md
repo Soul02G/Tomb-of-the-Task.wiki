@@ -84,6 +84,5 @@ Sprite monedas coleccionadas level complete: ![alt](https://github.com/Soul02G/T
 
 Sprite estrellas coleccionadas level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20coleccionadas%20level%20complete.png?raw=true)
 
-Sprite resumenlevel complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true)
+Sprite resumen level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true)
 
-Sprite siguiente mapa level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20siguiente%20mapa%20level%20complete.png?raw=true)
