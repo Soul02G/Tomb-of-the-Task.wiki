@@ -28,6 +28,7 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 | [2 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/2_star.wav) | A 2 star level |
 | [3 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/3_star.wav) | A 3 star level |
 | [Death](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Death.wav) | Sharp sound when the character dies |
+| [Hitting wall]() | .... |
 ---
 
 ## Traps & Enemies
@@ -38,14 +39,22 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 | [Bat Enemy](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/bats.wav) | A high-pitched squeak accompanied by a faint flapping noise |
 | [Pufferfish Enemy](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pufferfish.wav) | The sound when they expand their spikes |
 | [Dart Trap](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/dart%20trap.wav) | A spit sound when a projectile is fired |
+| [Monkey](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/monkey.wav) | A robotic sound when a monkey arrives |
 ---
 
 ## UI
 
 | Track | Description |
 | ----------- | -------- |
-| [Menu Navigation]() | A crisp, sharp "tick" or "click" for tapping UI buttons.
+| [Menu Navigation]() | A crisp, sharp "tick" or "click" for tapping UI buttons |
 | [Level Complete]() | ..... |
+| [Level exiting]() | ..... |
+| [Level selector]() | ..... |
 | [Win Screen]() | A short upbeat |
-| [Game Over]() | An xplosion sound that immediately stops the background music.
-| [Revive]() | An ascending twinkle if the player uses a revive mechanic.
+| [Game Over]() | An xplosion sound that immediately stops the background music |
+| [Revive]() | An ascending twinkle if the player uses a revive mechanic |
+| [Name appereance]() | .... |
+| [Next level]() | ...... |
+| [Pause button]() | ..... |
+| [Start level]() | ..... |
+| [Pause button appereance]() | .... |
