@@ -29,6 +29,10 @@ Tomb of the Mask is not a game with a profound narrative due to its nature as a 
 
 In each level, the player appears at the spawn point and must find the exit gate while avoiding enemies and traps. The game is not based on repetition, but rather on pattern recognition and fast thinking, as stopping in certain spots can be fatal or heavily penalized. This simple premise leads to plenty of possibilities of stages and difficulties to go through.
 
+#### Difficulty
+
+Analizing, we can see an increasing level of difficulty, not attacking player's reaction time, but by introducing new mechanics and hazards, also there's the stars, which are the completionist doom, these are not always in the path that the player wants to go through to complete the stage, forcing the player to navigate other ways with more hazards, adding a light layer of difficulty that can be increased.
+
 #### All Elements
 
 | Name | Image | Description |
