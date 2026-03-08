@@ -23,12 +23,12 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 | [Dot Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20dots.wav) | Rapid high-pitched "beep" |
 | [Coin Collection]() | A slightly louder more resonant "ding" that stands out from the standard dots. |
 | [Star Collection](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/collecting%20coin.wav) | A star pickup. |
-|[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/rebound.wav) | A very similar sound to the others, provoqued when a rebound platform is used |
+|[Rebound impact](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tramplin.wav) | A very similar sound to the others, provoqued when a rebound platform is used |
 | [1 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/1_star.wav) | A 1 star level |
 | [2 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/2_star.wav) | A 2 star level |
 | [3 Star level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/3_star.wav) | A 3 star level |
 | [Death](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Death.wav) | Sharp sound when the character dies |
-| [Hitting wall]() | .... |
+| [Hitting wall](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/hitting%20wall.wav) | .... |
 ---
 
 ## Traps & Enemies
@@ -46,15 +46,14 @@ The audios in Tomb of the Mask plays a huge role in the game's overall feel, ble
 
 | Track | Description |
 | ----------- | -------- |
-| [Menu Navigation]() | A crisp, sharp "tick" or "click" for tapping UI buttons |
-| [Level Complete]() | ..... |
-| [Level exiting]() | ..... |
-| [Level selector]() | ..... |
-| [Win Screen]() | A short upbeat |
-| [Game Over]() | An xplosion sound that immediately stops the background music |
-| [Revive]() | An ascending twinkle if the player uses a revive mechanic |
-| [Name appereance]() | .... |
-| [Next level]() | ...... |
-| [Pause button]() | ..... |
-| [Start level]() | ..... |
-| [Pause button appereance]() | .... |
+| [Menu Navigation](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/menu%20selector.wav) | A crisp, sharp "tick" or "click" for tapping UI buttons |
+| [Name appereance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/name%20apperence.wav) | .... |
+| [Zoom in to start the game](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/zoom%20in%20start%20the%20game.wav) | A short upbeat |
+| [Level Complete](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20complete.wav) | ..... |
+| [Level exiting](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20exiting.wav) | ..... |
+| [Level selector](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20selector.wav) | ..... |
+| [Game Over](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/game%20over.wav) | An xplosion sound that immediately stops the background music |
+| [Next level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/next%20level.wav) | ...... |
+| [Pause button](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | ..... |
+| [Start level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/start%20level.wav) | ..... |
+| [Pause button appereance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | .... |
