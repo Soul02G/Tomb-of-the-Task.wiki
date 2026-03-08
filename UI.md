@@ -2,6 +2,8 @@
 
 ## Menu Workflow
 
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Animacion%20a%20menu.gif?raw=true)
+
 The Tomb of the Mask user interface is designed to be simple and clear, allowing the player to easily navigate between the different screens of the game.
 
 The game begins with an intro animation that introduces the player to the game.
