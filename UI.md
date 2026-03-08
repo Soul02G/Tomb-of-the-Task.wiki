@@ -48,46 +48,42 @@ Los elementos de la interfaz están compuestos por diferentes sprites que repres
 
 ### **Botones**
 
-Sprite salir menu, menu ingame.png
+Sprite salir menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20salir%20menu,%20menu%20ingame.png?raw=true)
 
-Sprite salir de menu, not ingame.png
+Sprite seguir jugando y salir a level map: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seguir%20jugando%20y%20salir%20a%20level%20map,%20menu%20iingame.png?raw=true)
 
-Sprite seguir jugando y salir a level map, menu ingame.png
-
-Sprite ir a menu, menu revivir.png
-
-Sprite menu revivir.png
+Sprite menu revivir: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20menu%20revivir.png?raw=true)
 
 ### **Iconos**
 
-Sprite monedas ingame.png
+Sprite monedas: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true)
 
-Sprite estrellas ingame.png
+Sprite estrellas: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20estrella_sola.png?raw=true)
 
-Sprite escudo ingame.png
+Sprite escudo: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true)
 
-Sprite abrir cofre level complete.png
+Sprite abrir cofre en nivel: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20level%20complete.png?raw=true)
 
-Sprite abrir cofre menu mapa.png
+Sprite abrir cofre menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20abrir%20cofre%20menu%20mapa%20niveles.png?raw=true)
 
 ### **Elementos de menú**
 
-Sprite seleccion mapas menu mapa niveles.png
+Sprite seleccion mapas menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seleccion%20mapas%20menu%20mapa%20niveles.png?raw=true)
 
-Sprite apartado mapas menu mapa niveles.png
+Sprite apartado mapas menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20apartado%20mapas%20menu%20mapa%20niveles.png?raw=true)
 
-Sprite configuracion menu mapa niveles.png
+Sprite configuracion menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20configuracion%20menu%20mapa%20niveles.png?raw=true)
 
-Sprite tipografia menu mapa niveles.png
+Sprite tipografia menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20tipografia%20menu%20mapa%20niveles.png?raw=true)
 
-Sprite monedas menu mapa niveles.png
+Sprite monedas menu: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20menu%20mapa%20niveles.png?raw=true)
 
 ### **Indicadores de nivel**
 
-Sprite monedas coleccionadas level complete.png
+Sprite monedas coleccionadas level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20coleccionadas%20level%20complete.png?raw=true)
 
-Sprite estrellas coleccionadas level complete.png
+Sprite estrellas coleccionadas level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20coleccionadas%20level%20complete.png?raw=true)
 
-Sprite showcase level complete.png
+Sprite resumenlevel complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true)
 
-Sprite siguiente mapa level complete.png
+Sprite siguiente mapa level complete: ![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20siguiente%20mapa%20level%20complete.png?raw=true)
