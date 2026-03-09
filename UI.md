@@ -2,7 +2,7 @@
 
 ## Menu Workflow
 
-![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Animacion%20a%20menu.gif?raw=true)
+<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Animacion%20a%20menu.gif?raw=true" width="300">
 
 The Tomb of the Mask user interface is designed to be simple and clear, allowing the player to easily navigate between the different screens of the game.
 
@@ -28,7 +28,7 @@ There are also settings menus that allow the player to modify different game opt
 
 During gameplay, the HUD shows the player important information about the state of the game.
 
-<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20HUD.jpeg?raw=true" width="600">
+<img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/level%20HUD.jpeg?raw=true" width="300">
 
 The main HUD elements include:
 
