@@ -84,3 +84,17 @@ The main HUD elements include:
 | Collected Coins (Level Complete) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20coleccionadas%20level%20complete.png?raw=true" width="120"> |
 | Collected Stars (Level Complete) | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20coleccionadas%20level%20complete.png?raw=true" width="120"> |
 | Level Complete Summary | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20showcase%20level%20complete.png?raw=true" width="250"> |
+
+---
+
+## Settings
+
+| Setting | Sprite |
+|------|------|
+| Settings Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu.png?raw=true" width="150"> |
+| Activate Music | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20music.png?raw=true" width="120"> |
+| Activate SFX | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20soundfx.png?raw=true" width="120"> |
+| Haptic Response | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20haptic%20response.png?raw=true" width="120"> |
+| Push Notifications | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20push%20notifications.png?raw=true" width="120"> |
+| Change Language | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settigns%20translate.png?raw=true" width="120"> |
+| Close Settings | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu%20go%20back.png?raw=true" width="120"> |
