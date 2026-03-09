@@ -58,3 +58,4 @@ We separated the tasks into 7 different categories:
 - Management
 * Andrea
 
+For organizational matters, we've created a https://trello.com/invite/b/6992cdea03440eec2f54df86/ATTI2350beff93018180c3403ded12542f61992FF2F2/tomb-of-the-mask-projecte-i[Trello] with every single task, info and member assignment.
