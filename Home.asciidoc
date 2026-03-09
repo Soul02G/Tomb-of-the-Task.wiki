@@ -12,7 +12,7 @@ image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20w
 
 ---
 
-# **Index of sections**
+## **Index of sections**
 
 - https://github.com/Soul02G/Tomb-of-the-Task/wiki/Welcome-page[Welcome page]
 - https://github.com/Soul02G/Tomb-of-the-Task/wiki/General-analysis[General analysis]
@@ -23,7 +23,7 @@ image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20w
 
 ---
 
-# **List of tasks and member assignments**
+## **List of tasks and member assignments**
 
 Members of the group (GitHub ID):
 
