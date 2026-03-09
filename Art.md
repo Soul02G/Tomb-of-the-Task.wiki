@@ -134,6 +134,7 @@ This level is the most difficult in the game, and it's the last.
 
 Hazards: This stage indroduces new enemies, the fish and the monkey
 
+Gameplay: In this level, you have to be patient, because of the quantities of dangers that has the level.
 
 ## Sprite sheet
 
