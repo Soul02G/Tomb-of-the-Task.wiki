@@ -34,6 +34,7 @@ Members of the group (GitHub ID):
 . Vladimir Solovev https://github.com/Undermancer[@Undermancer]
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
+For organizational matters, we've created a https://trello.com/invite/b/6992cdea03440eec2f54df86/ATTI2350beff93018180c3403ded12542f61992FF2F2/tomb-of-the-mask-projecte-i[Trello] with every single task, info and member assignment.
 
 We separated the tasks into 7 different categories:
 
@@ -58,4 +59,3 @@ We separated the tasks into 7 different categories:
 - Management
 * Andrea
 
-For organizational matters, we've created a https://trello.com/invite/b/6992cdea03440eec2f54df86/ATTI2350beff93018180c3403ded12542f61992FF2F2/tomb-of-the-mask-projecte-i[Trello] with every single task, info and member assignment.
