@@ -35,7 +35,7 @@ Members of the group (GitHub ID):
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
-We separated the tasks into 6 different categories:
+We separated the tasks into 7 different categories:
 
 - Comsmetics
 * Jordi
