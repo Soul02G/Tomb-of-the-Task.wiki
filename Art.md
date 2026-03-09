@@ -128,6 +128,11 @@ Gameplay: You cannot simply rush through; you must wait for the enemy to deflate
 
 ### Level 5:
 
+![559731491-3824a72e-f498-4cbb-a176-6adf9c19f0ff](https://github.com/user-attachments/assets/87badaea-c347-4f91-b3ef-6e367b0604bd)
+
+This level is the most difficult in the game, and it's the last.
+
+Hazards: This stage indroduces new enemies, the fish and the monkey
 
 
 ## Sprite sheet
