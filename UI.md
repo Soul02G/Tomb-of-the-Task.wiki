@@ -91,10 +91,10 @@ The main HUD elements include:
 
 | Setting | Sprite |
 |------|------|
-| Settings Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu.png?raw=true" width="150"> |
-| Activate Music | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20music.png?raw=true" width="120"> |
-| Activate SFX | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20soundfx.png?raw=true" width="120"> |
-| Haptic Response | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20haptic%20response.png?raw=true" width="120"> |
-| Push Notifications | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20push%20notifications.png?raw=true" width="120"> |
-| Change Language | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settigns%20translate.png?raw=true" width="120"> |
-| Close Settings | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu%20go%20back.png?raw=true" width="120"> |
+| Settings Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu.png?raw=true" width="70"> |
+| Music | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20music.png?raw=true" width="70"> |
+| SFX | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20soundfx.png?raw=true" width="70"> |
+| Haptic Response | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20haptic%20response.png?raw=true" width="70"> |
+| Push Notifications | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20push%20notifications.png?raw=true" width="70"> |
+| Language | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settigns%20translate.png?raw=true" width="70"> |
+| Close | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/sprite%20settings%20menu%20go%20back.png?raw=true" width="70"> |
