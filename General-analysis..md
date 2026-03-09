@@ -9,9 +9,10 @@ Tomb of the Mask is primarily an action-puzzle arcade game. It is heavily catego
 
 -**Downwell:** Shares the fast-paced, and vertical retro-arcade aesthetic 
 
--**Super Fowlst:** Matches the game's bite-sized, frantic action and level-based arcade structure.
-
 ---
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Dise%C3%B1o%20sin%20t%C3%ADtulo.jpg)
+---
+
 
 # **History & Development**
 
@@ -27,6 +28,10 @@ Original Creators & Publisher: The game was originally created and developed by 
 
 ---
 
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/tomb-of-the-mask-key-art.webp)
+
+---
+
 # **History of Versions & Evolution:**
 
 First period: At launch, the game exclusively featured an infinite, procedurally generated vertical labyrinth where players simply tried to survive as long as possible against a rising tide of doom.
@@ -36,3 +41,6 @@ Main changes: A massive turning point in the game's version history was an updat
 Spinoffs: The game's immense success (surpassing 200 million downloads) led to the 2019 release of a sister game, Tomb of the Mask: Color, which focused on painting the floors of the maze.
 
 Actuallity (Up to 2026): The game operates on a "games-as-a-service" model. Recent updates have continuously introduced new game mechanics (like a chasing snake enemy), limited-time seasonal events ("Color Quests"), and a steadily expanding roster of collectible masks that grant distinct passive abilities.
+
+---
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/maxresdefault.jpg)
