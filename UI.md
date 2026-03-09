@@ -48,7 +48,7 @@ The main HUD elements include:
 | Button | Sprite |
 |------|------|
 | Exit Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20salir%20menu,%20menu%20ingame.png?raw=true" width="100"> |
-| Continue Playing / Exit to Level Map | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seguir%20jugando%20y%20salir%20a%20level%20map,%20menu%20iingame.png?raw=true" width="100"> |
+| Exit to Level / Map Continue Playing  | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seguir%20jugando%20y%20salir%20a%20level%20map,%20menu%20iingame.png?raw=true" width="100"> |
 | Revive Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20menu%20revivir.png?raw=true" width="120"> |
 
 ---
