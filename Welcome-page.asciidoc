@@ -101,3 +101,4 @@ When touching any of the elements that cause the character to die, create a wind
 
 - **Credit screen (Jordi)**:
 Create a credit scene when the game is complete.
+
