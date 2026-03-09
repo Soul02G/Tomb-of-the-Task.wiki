@@ -3,18 +3,17 @@
 
 Tomb of the Mask is an infinite maze-crawler where speed and precision are the only things standing between you and success. Players control a brave explorer who, upon discovering a mystical mask, gains the ability to dash along walls at lightning speed. Your goal is to escape all the labyrinths, dodge lethal traps, collect power-ups, and stay ahead of the rising tide for you to reach the exit.
 
-image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/tomb%20game%20display.png?raw=true[alt]
-
+![alt](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/tomb%20game%20display.png?raw=true)
 ---
 
 # **Index of sections**
 
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/Welcome-page[Welcome page]
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/General-analysis[General analysis]
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/Desing[Design]
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/UI[UI]
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/Audio[Audio]
-- https://github.com/Soul02G/Tomb-of-the-Task/wiki/Art[Art]
+- [Welcome page](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Welcome-page)
+- [General analysis](https://github.com/Soul02G/Tomb-of-the-Task/wiki/General-analysis)
+- [Design](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Desing)
+- [UI](https://github.com/Soul02G/Tomb-of-the-Task/wiki/UI)
+- [Audio](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Audio)
+- [Art](https://github.com/Soul02G/Tomb-of-the-Task/wiki/Art)
 
 ---
 
@@ -22,11 +21,11 @@ image::https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20w
 
 Members of the group (GitHub ID):
 
-. Sergio Garcia Pérez https://github.com/Soul02G[@soul02G] 
-. Jordi Fernández Prat https://github.com/jordifdezzz[@jordifdezzz]
-. Sergio Andrés Llanos Orozco https://github.com/Serinio28[@Serinio28]
-. Andrea Vasco Peiró https://github.com/andreavsc30[@Andreavsc30]
-. Vladimir Solovev https://github.com/Undermancer[@Undermancer]
+. Sergio Garcia Pérez [@soul02G](https://github.com/Soul02G)
+. Jordi Fernández Prat [@jordifdezzz](https://github.com/jordifdezzz)
+. Sergio Andrés Llanos Orozco [@Serinio28](https://github.com/Serinio28)
+. Andrea Vasco Peiró [@Andreavsc30](https://github.com/andreavsc30)
+. Vladimir Solovev [@Undermancer](https://github.com/Undermancer)
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
