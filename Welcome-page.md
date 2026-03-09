@@ -21,11 +21,15 @@ Tomb of the Mask is an infinite maze-crawler where speed and precision are the o
 
 Members of the group (GitHub ID):
 
-. Sergio Garcia Pérez [@soul02G](https://github.com/Soul02G)
-. Jordi Fernández Prat [@jordifdezzz](https://github.com/jordifdezzz)
-. Sergio Andrés Llanos Orozco [@Serinio28](https://github.com/Serinio28)
-. Andrea Vasco Peiró [@Andreavsc30](https://github.com/andreavsc30)
-. Vladimir Solovev [@Undermancer](https://github.com/Undermancer)
+1.  Sergio Garcia Pérez [@soul02G](https://github.com/Soul02G)
+
+2. Jordi Fernández Prat [@jordifdezzz](https://github.com/jordifdezzz)
+
+3. Sergio Andrés Llanos Orozco [@Serinio28](https://github.com/Serinio28)
+
+4. Andrea Vasco Peiró [@Andreavsc30](https://github.com/andreavsc30)
+
+5. Vladimir Solovev [@Undermancer](https://github.com/Undermancer)
 
 Our project has been divided into different categories depending on the field of the task. At the same time, tasks have been equally distributed, considering each member's skills and workflow.
 
