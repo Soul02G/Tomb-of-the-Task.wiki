@@ -41,7 +41,7 @@ The main sprites of the game are:
 
 ### Enemies:
 
-<img width="128" height="128" alt="fish" src="https://github.com/user-attachments/assets/ff64c815-f3e2-424a-85dc-47c349cb3566" />  <img width="128" height="128" alt="Monkey" src="https://github.com/user-attachments/assets/7eea24b1-ab89-4fd8-af0f-1730ef5b45f9" />  <img width="128" height="128" alt="Bat" src="https://github.com/user-attachments/assets/440b605f-8ed2-4d5f-b4bc-b7f35ee6e6f9" />
+<img width="128" height="128" alt="fish" src="https://github.com/user-attachments/assets/ff64c815-f3e2-424a-85dc-47c349cb3566" /> <img width="133" height="116" alt="Monkey_full" src="https://github.com/user-attachments/assets/718407c3-39f4-47e1-8bd0-878440787941" />  <img width="128" height="128" alt="Bat" src="https://github.com/user-attachments/assets/440b605f-8ed2-4d5f-b4bc-b7f35ee6e6f9" />
 
 
 
