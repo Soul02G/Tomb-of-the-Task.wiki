@@ -31,7 +31,7 @@ In each level, the player appears at the spawn point and must find the exit gate
 
 #### Difficulty
 
-Analizing, we can see an increasing level of difficulty, not attacking player's reaction time, but by introducing new mechanics and hazards, also there's the stars, which are the completionist doom, these are not always in the path that the player wants to go through to complete the stage, forcing the player to navigate other ways with more hazards, adding a light layer of difficulty that can be increased.
+Analizing, we can see an increasing level of difficulty, not attacking player's reaction time, but by introducing new mechanics and hazards. Also there're the stars, which add a small challenge for the completionists. These are not always in the path that the player wants to go through to complete the stage, forcing the player to navigate alternative paths with more hazards, adding a light layer of difficulty that can be increased.
 
 #### All Elements
 
