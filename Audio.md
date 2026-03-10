@@ -57,4 +57,4 @@ The audios in Tomb of the Mask play a huge role in the game's overall feel, blen
 | [Next level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/next%20level.wav) | When a level is complete, the sound that generates the "next level" button |
 | [Pause button](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | Same sound as the UI interface sound |
 | [Start level](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/start%20level.wav) | A long metallic sound when the player makes the first move |
-| [Pause button appearance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | metallic slide sound as the menu opens. |
+| [Pause button appearance](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/pause%20button.wav) | Metallic slide sound as the menu opens. |
