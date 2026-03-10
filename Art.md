@@ -11,7 +11,7 @@
 
 ## Mood analysis
 
-The visual style of the game is based by tomb of the mask.
+The visual style of the game is based on the pixel art style of tomb of the mask.
 The overall mood is arcade, retro and adventurous. The game takes place inside an old labyrinths, that you have to achieve how to exit.
 
 The art style uses pixel art with bright neon colors, combined with dark backgrounds.
