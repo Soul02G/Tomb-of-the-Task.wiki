@@ -8,8 +8,8 @@ The audios in Tomb of the Mask play a huge role in the game's overall feel, blen
 
 | Track | Description |
 | ----------- | -------- | 
-| [GroovyTraps (Tomb of the Mask OST)](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/GroovyTraps%20(Tomb%20of%20the%20Mask%20OST).wav) | plays during a stage in Stage Mode |
-| [Tomb of the Mask - Crystal Nocturne](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tomb%20of%20the%20Mask%20-%20Crystal%20Nocturne.wav) | plays on the game's menu  |
+| [GroovyTraps (Tomb of the Mask OST)](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/GroovyTraps%20(Tomb%20of%20the%20Mask%20OST).wav) | Plays during a stage in Stage Mode |
+| [Tomb of the Mask - Crystal Nocturne](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Tomb%20of%20the%20Mask%20-%20Crystal%20Nocturne.wav) | Plays on the game's menu  |
 | [Main screen](https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/main%20screen%20track.wav) | The song that plays on the main screen of the game when you open it |
 
 ---
