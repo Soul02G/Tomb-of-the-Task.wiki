@@ -37,7 +37,7 @@ The main HUD elements include:
 | **Coin Counter** – Shows the coins collected during the level | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20monedas%20ingame.png?raw=true" width="80"> |
 | **Star Indicator** – Represents the progress or score obtained in the level | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20estrellas%20ingame.png?raw=true" width="80"> |
 | **Pause Button** – Allows the player to pause the game | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20pausa%20ingame.png?raw=true" width="80"> |
-| **Shield / Power-up Indicator** – Ability activation icon | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="80"> |
+| **Shield / Power-up Indicator** – Ability activation icon and uses left | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20escudo%20ingame.png?raw=true" width="80"> |
 
 ---
 
@@ -69,7 +69,7 @@ The main HUD elements include:
 
 | Element | Sprite |
 |------|------|
-| Map Selection | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seleccion%20mapas%20menu%20mapa%20niveles.png?raw=true" width="150"> |
+| Level Selection | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20seleccion%20mapas%20menu%20mapa%20niveles.png?raw=true" width="150"> |
 | Map Section | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20apartado%20mapas%20menu%20mapa%20niveles.png?raw=true" width="150"> |
 | Settings Menu | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20configuracion%20menu%20mapa%20niveles.png?raw=true" width="150"> |
 | Menu Typography | <img src="https://github.com/Soul02G/Tomb-of-the-Task/blob/main/cosas%20de%20la%20wiki/Sprite%20tipografia%20menu%20mapa%20niveles.png?raw=true" width="150"> |
